@@ -1,0 +1,15 @@
+{
+    "fold": 5,
+    "model_type": "ann",
+    "fingerprint": "chemberta_77M",
+    "best_params": {
+        "n_layers": 1,
+        "n_units_l0": 768,
+        "lr": 0.0029620644939427677
+    },
+    "metrics": {
+        "roc_auc": 0.8763440847396851,
+        "average_precision": 0.5280326008796692
+    },
+    "model_path": "balanced_survey_output\\chemberta_77M_ann_fold4\\model.pt"
+}

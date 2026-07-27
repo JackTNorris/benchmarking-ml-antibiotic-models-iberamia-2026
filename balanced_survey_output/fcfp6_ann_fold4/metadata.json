@@ -1,0 +1,16 @@
+{
+    "fold": 5,
+    "model_type": "ann",
+    "fingerprint": "fcfp6",
+    "best_params": {
+        "n_layers": 2,
+        "n_units_l0": 896,
+        "n_units_l1": 640,
+        "lr": 0.0036313148201722045
+    },
+    "metrics": {
+        "roc_auc": 0.8072356581687927,
+        "average_precision": 0.49338436126708984
+    },
+    "model_path": "balanced_survey_output\\fcfp6_ann_fold4\\model.pt"
+}

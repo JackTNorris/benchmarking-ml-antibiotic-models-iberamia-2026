@@ -1,0 +1,18 @@
+{
+    "fold": 2,
+    "model_type": "chemprop",
+    "fingerprint": "graph+rdkit",
+    "best_params": {
+        "message_hidden_dim": 900,
+        "depth": 2,
+        "ffn_num_layers": 2,
+        "ffn_hidden_dim": 2400,
+        "dropout": 0.15000000000000002,
+        "lr": 5.783281026804656e-05
+    },
+    "metrics": {
+        "roc_auc": 0.8746048472075869,
+        "average_precision": 0.6227681533907181
+    },
+    "model_path": "balanced_survey_output_pt_2\\graph+rdkit_chemprop_fold1\\model.pt"
+}

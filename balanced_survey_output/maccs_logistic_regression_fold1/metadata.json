@@ -1,0 +1,17 @@
+{
+    "fold": 2,
+    "model_type": "logistic_regression",
+    "fingerprint": "maccs",
+    "best_params": {
+        "solver_penalty": "liblinear_l2",
+        "C": 0.02426414721200824,
+        "tol": 0.00013788769953624298,
+        "max_iter": 237,
+        "class_weight": "balanced"
+    },
+    "metrics": {
+        "roc_auc": 0.9195644538110292,
+        "average_precision": 0.5358619980945594
+    },
+    "model_path": "balanced_survey_output\\maccs_logistic_regression_fold1\\model.pkl"
+}

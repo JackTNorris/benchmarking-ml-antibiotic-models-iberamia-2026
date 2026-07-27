@@ -1,0 +1,19 @@
+{
+    "fold": 1,
+    "model_type": "xgb",
+    "fingerprint": "maccs",
+    "best_params": {
+        "n_estimators": 600,
+        "max_depth": 22,
+        "learning_rate": 0.004726689856348479,
+        "subsample": 0.9498091752446811,
+        "colsample_bytree": 0.5957849645240709,
+        "gamma": 1.9928750079747777e-05,
+        "min_child_weight": 5
+    },
+    "metrics": {
+        "roc_auc": 0.5915178571428572,
+        "average_precision": 0.14051724137931032
+    },
+    "model_path": "balanced_survey_output\\maccs_xgb_fold0\\model.json"
+}

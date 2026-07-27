@@ -1,0 +1,18 @@
+{
+    "fold": 5,
+    "model_type": "random_forest",
+    "fingerprint": "maccs",
+    "best_params": {
+        "n_estimators": 400,
+        "max_depth": 6,
+        "min_samples_split": 2,
+        "min_samples_leaf": 2,
+        "max_features": null,
+        "class_weight": "balanced"
+    },
+    "metrics": {
+        "roc_auc": 0.8994922341696535,
+        "average_precision": 0.6321927649750274
+    },
+    "model_path": "balanced_survey_output\\maccs_random_forest_fold4\\model.pkl"
+}

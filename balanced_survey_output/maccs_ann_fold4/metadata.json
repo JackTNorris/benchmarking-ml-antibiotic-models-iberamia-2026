@@ -1,0 +1,16 @@
+{
+    "fold": 5,
+    "model_type": "ann",
+    "fingerprint": "maccs",
+    "best_params": {
+        "n_layers": 2,
+        "n_units_l0": 128,
+        "n_units_l1": 896,
+        "lr": 0.0006273665485709031
+    },
+    "metrics": {
+        "roc_auc": 0.8911663293838501,
+        "average_precision": 0.5484556555747986
+    },
+    "model_path": "balanced_survey_output\\maccs_ann_fold4\\model.pt"
+}

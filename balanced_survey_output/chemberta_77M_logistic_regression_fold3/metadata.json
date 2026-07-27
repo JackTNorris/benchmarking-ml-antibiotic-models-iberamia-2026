@@ -1,0 +1,18 @@
+{
+    "fold": 4,
+    "model_type": "logistic_regression",
+    "fingerprint": "chemberta_77M",
+    "best_params": {
+        "solver_penalty": "saga_elasticnet",
+        "C": 2.5240807943374803,
+        "tol": 8.280128057707744e-05,
+        "max_iter": 731,
+        "class_weight": null,
+        "l1_ratio": 0.48552811511927163
+    },
+    "metrics": {
+        "roc_auc": 0.85623973727422,
+        "average_precision": 0.5158334939813546
+    },
+    "model_path": "balanced_survey_output\\chemberta_77M_logistic_regression_fold3\\model.pkl"
+}

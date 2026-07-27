@@ -1,0 +1,17 @@
+{
+    "fold": 5,
+    "model_type": "logistic_regression",
+    "fingerprint": "ecfp4",
+    "best_params": {
+        "solver_penalty": "saga_l2",
+        "C": 0.020119440767244826,
+        "tol": 0.0004244290869544573,
+        "max_iter": 981,
+        "class_weight": null
+    },
+    "metrics": {
+        "roc_auc": 0.7337216248506571,
+        "average_precision": 0.4870451313778392
+    },
+    "model_path": "balanced_survey_output\\ecfp4_logistic_regression_fold4\\model.pkl"
+}

@@ -1,0 +1,19 @@
+{
+    "fold": 5,
+    "model_type": "xgb",
+    "fingerprint": "chemberta_77M",
+    "best_params": {
+        "n_estimators": 400,
+        "max_depth": 22,
+        "learning_rate": 0.2904859846271801,
+        "subsample": 0.7990804410512544,
+        "colsample_bytree": 0.5881360566473942,
+        "gamma": 0.09088968344286628,
+        "min_child_weight": 1
+    },
+    "metrics": {
+        "roc_auc": 0.6278748506571088,
+        "average_precision": 0.27906670692151075
+    },
+    "model_path": "balanced_survey_output_pt_2\\chemberta_77M_xgb_fold4\\model.json"
+}

@@ -1,0 +1,106 @@
+{
+    "logistic_regression_ECFP4": {
+        "roc_auc": 0.7613636363636364,
+        "average_precision": 0.4617197110291033
+    },
+    "random_forest_ECFP4": {
+        "roc_auc": 0.8125,
+        "average_precision": 0.4920131329624254
+    },
+    "xgb_ECFP4": {
+        "roc_auc": 0.625,
+        "average_precision": 0.2763157894736842
+    },
+    "logistic_regression_FCFP4": {
+        "roc_auc": 0.7744318181818183,
+        "average_precision": 0.452446840217959
+    },
+    "random_forest_FCFP4": {
+        "roc_auc": 0.8102272727272727,
+        "average_precision": 0.4812120741023512
+    },
+    "xgb_FCFP4": {
+        "roc_auc": 0.6829545454545455,
+        "average_precision": 0.2469298245614035
+    },
+    "logistic_regression_ECFP6": {
+        "roc_auc": 0.7772727272727273,
+        "average_precision": 0.4557615687403994
+    },
+    "random_forest_ECFP6": {
+        "roc_auc": 0.7812499999999999,
+        "average_precision": 0.4787788418707976
+    },
+    "xgb_ECFP6": {
+        "roc_auc": 0.6227272727272728,
+        "average_precision": 0.19298245614035087
+    },
+    "logistic_regression_FCFP6": {
+        "roc_auc": 0.7670454545454545,
+        "average_precision": 0.4597006106069033
+    },
+    "random_forest_FCFP6": {
+        "roc_auc": 0.796590909090909,
+        "average_precision": 0.47869676732481614
+    },
+    "xgb_FCFP6": {
+        "roc_auc": 0.625,
+        "average_precision": 0.2763157894736842
+    },
+    "logistic_regression_MACCS": {
+        "roc_auc": 0.7988636363636363,
+        "average_precision": 0.43763482611466037
+    },
+    "random_forest_MACCS": {
+        "roc_auc": 0.8698863636363636,
+        "average_precision": 0.4575352785195075
+    },
+    "xgb_MACCS": {
+        "roc_auc": 0.6227272727272728,
+        "average_precision": 0.19298245614035087
+    },
+    "logistic_regression_ChemBERTa": {
+        "roc_auc": 0.8647727272727272,
+        "average_precision": 0.4098124098124098
+    },
+    "random_forest_ChemBERTa": {
+        "roc_auc": 0.8357954545454546,
+        "average_precision": 0.5260668743766228
+    },
+    "xgb_ChemBERTa": {
+        "roc_auc": 0.5602272727272727,
+        "average_precision": 0.09320175438596491
+    },
+    "ANN_ECFP4": {
+        "test_auc": 0.6767045259475708,
+        "test_prc": 0.24379366636276245
+    },
+    "ANN_FCFP4": {
+        "test_auc": 0.6903408765792847,
+        "test_prc": 0.21890467405319214
+    },
+    "ANN_ECFP6": {
+        "test_auc": 0.6971591114997864,
+        "test_prc": 0.21401086449623108
+    },
+    "ANN_FCFP6": {
+        "test_auc": 0.7124999761581421,
+        "test_prc": 0.3274601399898529
+    },
+    "ANN_MACCS": {
+        "test_auc": 0.7772727608680725,
+        "test_prc": 0.3735455274581909
+    },
+    "ANN_ChemBERTa": {
+        "test_auc": 0.7534090876579285,
+        "test_prc": 0.21641194820404053
+    },
+    "Chemprop": {
+        "test/roc": 0.8176136612892151,
+        "test/prc": 0.271617591381073
+    },
+    "chemprop-no-features": {
+        "test/roc": 0.5267045497894287,
+        "test/prc": 0.2032465934753418
+    }
+}

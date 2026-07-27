@@ -1,0 +1,17 @@
+{
+    "fold": 2,
+    "model_type": "logistic_regression",
+    "fingerprint": "ecfp6",
+    "best_params": {
+        "solver_penalty": "liblinear_l2",
+        "C": 0.0033868970803883187,
+        "tol": 2.1367261395081565e-05,
+        "max_iter": 584,
+        "class_weight": "balanced"
+    },
+    "metrics": {
+        "roc_auc": 0.945995785036881,
+        "average_precision": 0.7140170981178613
+    },
+    "model_path": "balanced_survey_output\\ecfp6_logistic_regression_fold1\\model.pkl"
+}

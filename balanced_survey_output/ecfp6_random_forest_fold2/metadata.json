@@ -1,0 +1,18 @@
+{
+    "fold": 3,
+    "model_type": "random_forest",
+    "fingerprint": "ecfp6",
+    "best_params": {
+        "n_estimators": 700,
+        "max_depth": 12,
+        "min_samples_split": 10,
+        "min_samples_leaf": 3,
+        "max_features": null,
+        "class_weight": "balanced"
+    },
+    "metrics": {
+        "roc_auc": 0.8864324253191208,
+        "average_precision": 0.6256031028321892
+    },
+    "model_path": "balanced_survey_output\\ecfp6_random_forest_fold2\\model.pkl"
+}

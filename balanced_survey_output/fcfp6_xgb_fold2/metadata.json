@@ -1,0 +1,19 @@
+{
+    "fold": 3,
+    "model_type": "xgb",
+    "fingerprint": "fcfp6",
+    "best_params": {
+        "n_estimators": 400,
+        "max_depth": 30,
+        "learning_rate": 0.049650072191817864,
+        "subsample": 0.6562518761787439,
+        "colsample_bytree": 0.5900722643343717,
+        "gamma": 8.46341087190333e-05,
+        "min_child_weight": 3
+    },
+    "metrics": {
+        "roc_auc": 0.7308198447164101,
+        "average_precision": 0.3331220419202163
+    },
+    "model_path": "balanced_survey_output\\fcfp6_xgb_fold2\\model.json"
+}

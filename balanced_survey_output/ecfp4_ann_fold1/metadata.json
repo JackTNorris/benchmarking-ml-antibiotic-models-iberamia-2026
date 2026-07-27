@@ -1,0 +1,15 @@
+{
+    "fold": 2,
+    "model_type": "ann",
+    "fingerprint": "ecfp4",
+    "best_params": {
+        "n_layers": 1,
+        "n_units_l0": 256,
+        "lr": 0.0002391077887988968
+    },
+    "metrics": {
+        "roc_auc": 0.850193202495575,
+        "average_precision": 0.5975744128227234
+    },
+    "model_path": "balanced_survey_output\\ecfp4_ann_fold1\\model.pt"
+}

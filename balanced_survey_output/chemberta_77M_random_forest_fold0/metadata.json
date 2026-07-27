@@ -1,0 +1,18 @@
+{
+    "fold": 1,
+    "model_type": "random_forest",
+    "fingerprint": "chemberta_77M",
+    "best_params": {
+        "n_estimators": 100,
+        "max_depth": 7,
+        "min_samples_split": 5,
+        "min_samples_leaf": 5,
+        "max_features": "log2",
+        "class_weight": "balanced"
+    },
+    "metrics": {
+        "roc_auc": 0.7047991071428571,
+        "average_precision": 0.19259260756936888
+    },
+    "model_path": "balanced_survey_output_pt_2\\chemberta_77M_random_forest_fold0\\model.pkl"
+}
